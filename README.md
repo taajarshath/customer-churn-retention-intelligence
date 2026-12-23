@@ -1,5 +1,8 @@
 # Customer Churn Prediction & Retention Intelligence
 
+[![Core Project CI](https://github.com/taajarshath/customer-churn-retention-intelligence/actions/workflows/core-ci.yml/badge.svg)](https://github.com/taajarshath/customer-churn-retention-intelligence/actions)
+
+
 An end-to-end Data Science and local MLOps portfolio project.
 
 ## Business objective
@@ -100,3 +103,41 @@ Original author: Pavana B M. The upstream MIT license is preserved.
 Dataset acquisition details are documented in data/README.md.
 The model-free CI command is `bash scripts/core_ci.sh` after installing the reviewed Linux dependencies using the workflow's pinned lock files.
 Private model artifacts are excluded. Exact artifact reconstruction from the public repository alone has not been verified.
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[IBM Telco Dataset] --> B[Data Validation]
+    B --> C[MySQL Storage and SQL Analysis]
+    B --> D[EDA and Statistical Analysis]
+    B --> E[ML Preprocessing and Training]
+    E --> F[Model Evaluation and Threshold Selection]
+    F --> G[MLflow Model Registry]
+    G --> H[FastAPI Prediction Service]
+    G --> I[Retention Intelligence Simulator]
+    H --> J[Prometheus Application Metrics]
+    G --> K[Simulated Drift Analysis]
+    L[GitHub Actions CI] -.-> E
+    L -.-> H
+```
+
+## Visual Results
+
+### Customer Churn Analysis
+
+![Customer Churn Analysis](docs/images/churn_by_contract.svg)
+
+### Machine Learning Model Comparison
+
+![Model Comparison](docs/images/model_comparison.svg)
+
+### Threshold Optimization
+
+![Threshold Comparison](docs/images/threshold_comparison.svg)
+
+### Retention Intelligence
+
+![Retention Simulation](docs/images/retention_simulation.svg)
+
+Scenario: budget 100, contact cost 10, assumed risk reduction 25%. Benefits are hypothetical.
