@@ -1,0 +1,19 @@
+{
+  "model_uri": "models:/customer-churn-classifier/1",
+  "synthetic_customers": 24,
+  "scenarios": 18,
+  "default_scenario": {
+    "customers": 24,
+    "high_risk_customers": 8,
+    "eligible_customers": 4,
+    "selected_customers": 4,
+    "budget": 300,
+    "budget_used": 60,
+    "budget_remaining": 240,
+    "hypothetical_expected_benefit": 82.98981971740723,
+    "hypothetical_net_benefit": 22.98981971740723,
+    "hypothetical_avoided_churn": 0.5314094871282578
+  },
+  "holdout_re_evaluated": false,
+  "actual_intervention_outcomes_available": false
+}

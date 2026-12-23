@@ -1,0 +1,4 @@
+Local clean-workspace CI simulation: PASS
+Private dataset and model registry excluded.
+Existing audited Linux environment used.
+Actual GitHub-hosted workflow execution: pending publication.

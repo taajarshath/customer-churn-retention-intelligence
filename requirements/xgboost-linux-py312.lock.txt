@@ -1,0 +1,1 @@
+xgboost-cpu==3.5.0 --hash=sha256:fcaa969283cfc268d3fb31f98cb3507591c112362757b73d7ee7c1b82046f32a

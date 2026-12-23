@@ -1,0 +1,12 @@
+{
+  "reference_rows": 24,
+  "shifted_rows": 24,
+  "features": 19,
+  "stable_alerts": 0,
+  "synthetic_drift_alerts": 4,
+  "prediction_score_ks": 0.875,
+  "alert_threshold": 0.25,
+  "simulation_only": true,
+  "actual_model_performance_measured": false,
+  "holdout_re_evaluated": false
+}

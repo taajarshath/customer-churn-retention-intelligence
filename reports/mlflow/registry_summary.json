@@ -1,0 +1,17 @@
+{
+  "experiment": "customer-churn-retention-intelligence",
+  "run_id": "0906d8ce7e1145f9a2596e6ab7fcd5be",
+  "model_name": "customer-churn-classifier",
+  "model_version": "1",
+  "model_uri": "models:/customer-churn-classifier/1",
+  "frozen_artifact_sha256": "b652265359699c04543d5d0faf3ed777cb7adabc19d4b5652c80e907fab3f6a8",
+  "threshold": 0.2,
+  "synthetic_test_rows": 2,
+  "invalid_input_checks": 7,
+  "registry_integrity_verified": true,
+  "prediction_equivalence_verified": true,
+  "holdout_re_evaluated": false,
+  "backend": "Local SQLite",
+  "production_deployment": false,
+  "mlflow_version": "3.19.0"
+}

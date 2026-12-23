@@ -1,0 +1,9 @@
+{
+  "model_version": "1",
+  "threshold": 0.2,
+  "api_tests_passed": 25,
+  "total_tests_passed": 78,
+  "local_http_verified": true,
+  "holdout_re_evaluated": false,
+  "production_deployment": false
+}

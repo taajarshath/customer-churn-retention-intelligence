@@ -1,0 +1,17 @@
+{
+  "selected_candidate": "XGBoost",
+  "primary_metric": "average_precision",
+  "best_parameters": {
+    "classifier__max_depth": 4,
+    "classifier__n_estimators": 100
+  },
+  "training_rows": 5634,
+  "random_seed": 42,
+  "cv_folds": 5,
+  "configurations_evaluated": 16,
+  "holdout_evaluated": false,
+  "selection_scope": "Training cross-validation",
+  "cv_selection_bias_possible": true,
+  "calibration_pending": true,
+  "threshold_selection_pending": true
+}

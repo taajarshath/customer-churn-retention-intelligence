@@ -1,0 +1,20 @@
+Feature,Test,Statistic,PValue,EffectType,EffectSize,SampleSize,Assumptions,HolmAdjustedP,SignificantAt005
+gender,Chi-square independence,0.522366503358827,0.46983394114265187,Cramers V,0.008612095078997826,7043,Expected counts >= 5,0.6324922631479023,False
+SeniorCitizen,Chi-square independence,160.35213184520632,9.477903507376051e-37,Cramers V,0.1508893281764731,7043,Expected counts >= 5,4.7389517536880256e-36,True
+Partner,Chi-square independence,159.41452843242658,1.5190366200997138e-36,Cramers V,0.15044754495917653,7043,Expected counts >= 5,6.076146480398855e-36,True
+Dependents,Chi-square independence,189.94033391334852,3.2760828093975594e-43,Cramers V,0.16422140157972526,7043,Expected counts >= 5,1.9656496856385357e-42,True
+PhoneService,Chi-square independence,1.0044084772333213,0.31624613157395115,Cramers V,0.011941980029003072,7043,Expected counts >= 5,0.6324922631479023,False
+MultipleLines,Chi-square independence,11.33044148319756,0.0034643829548773003,Cramers V,0.04010925283378871,7043,Expected counts >= 5,0.0103931488646319,True
+InternetService,Chi-square independence,732.309589667794,9.571788222840544e-160,Cramers V,0.32245455521230887,7043,Expected counts >= 5,1.4357682334260817e-158,True
+OnlineSecurity,Chi-square independence,849.9989679615965,2.661149635176552e-185,Cramers V,0.3474004326740552,7043,Expected counts >= 5,4.5239543798001384e-184,True
+OnlineBackup,Chi-square independence,601.812790113409,2.0797592160864276e-131,Cramers V,0.2923155121954445,7043,Expected counts >= 5,2.703686980912356e-130,True
+DeviceProtection,Chi-square independence,558.419369407389,5.505219496457244e-122,Cramers V,0.281579732968073,7043,Expected counts >= 5,6.606263395748693e-121,True
+TechSupport,Chi-square independence,828.1970684587394,1.4430840279998987e-180,Cramers V,0.3429161982469257,7043,Expected counts >= 5,2.308934444799838e-179,True
+StreamingTV,Chi-square independence,374.2039433109813,5.528994485739183e-82,Cramers V,0.2305023384466809,7043,Expected counts >= 5,4.976095037165265e-81,True
+StreamingMovies,Chi-square independence,375.6614793452656,2.667756755723681e-82,Cramers V,0.23095080906926801,7043,Expected counts >= 5,2.667756755723681e-81,True
+Contract,Chi-square independence,1184.5965720837926,5.863038300673391e-258,Cramers V,0.4101156965761409,7043,Expected counts >= 5,1.1139772771279444e-256,True
+PaperlessBilling,Chi-square independence,259.1609742710177,2.6145974237873335e-58,Cramers V,0.1918253316664679,7043,Expected counts >= 5,2.0916779390298668e-57,True
+PaymentMethod,Chi-square independence,648.1423274814,3.6823546520097993e-140,Cramers V,0.30335862555407056,7043,Expected counts >= 5,5.155296512813719e-139,True
+tenure,Mann-Whitney U,2515538.0,2.419635517951866e-208,Rank-biserial correlation,-0.4797343510572577,7043,Assumes independent observations; asymptotic test with ties,4.3553439323133585e-207,True
+MonthlyCharges,Mann-Whitney U,6003125.5,3.311627651988585e-54,Rank-biserial correlation,0.24157137914125104,7043,Assumes independent observations; asymptotic test with ties,2.3181393563920096e-53,True
+TotalCharges,Mann-Whitney U,3360665.0,1.9959848938845826e-84,Rank-biserial correlation,-0.30346363965438317,7032,Assumes independent observations; asymptotic test with ties,2.195583383273041e-83,True

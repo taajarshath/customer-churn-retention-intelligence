@@ -1,0 +1,8 @@
+{
+  "selection_scope": "Policy validation partition",
+  "raw_brier": 0.1320526897907257,
+  "sigmoid_brier": 0.13269141142643892,
+  "raw_log_loss": 0.4088958501815796,
+  "sigmoid_log_loss": 0.4109179752500563,
+  "selected_method": "uncalibrated"
+}

@@ -1,0 +1,20 @@
+Feature,Method,Distance,MissingRateChange,SyntheticAlert
+gender,Total variation distance,0.0,0.0,False
+SeniorCitizen,Total variation distance,0.0,0.0,False
+Partner,Total variation distance,0.0,0.0,False
+Dependents,Total variation distance,0.0,0.0,False
+tenure,KS statistic,0.9583333333333334,0.0,True
+PhoneService,Total variation distance,0.0,0.0,False
+MultipleLines,Total variation distance,0.0,0.0,False
+InternetService,Total variation distance,0.0,0.0,False
+OnlineSecurity,Total variation distance,0.0,0.0,False
+OnlineBackup,Total variation distance,0.0,0.0,False
+DeviceProtection,Total variation distance,0.0,0.0,False
+TechSupport,Total variation distance,0.0,0.0,False
+StreamingTV,Total variation distance,0.0,0.0,False
+StreamingMovies,Total variation distance,0.0,0.0,False
+Contract,Total variation distance,0.6666666666666666,0.0,True
+PaperlessBilling,Total variation distance,0.0,0.0,False
+PaymentMethod,Total variation distance,0.0,0.0,False
+MonthlyCharges,KS statistic,0.41666666666666674,0.0,True
+TotalCharges,KS statistic,0.9583333333333334,0.0,True
